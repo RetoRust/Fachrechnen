@@ -861,6 +861,246 @@ window.DEFAULT_CHAPTERS = [
           3,
           220
         ]
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und Versicherter Lohn – 1",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (32 Jahre) arbeitet jeden Monat 176 Stunden zu CHF 25.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 10.4 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der versicherte Jahreslohn?",
+        "answer": 33669.0,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 176 × 25.50 = CHF 4’488.00; Jahreslohn: 4’488.00 × 13 = CHF 58’344.00; versicherter Lohn: 58’344.00 − 24’675 = CHF 33’669.00; BVG gesamt: 33’669.00 × 10.4 ÷ 100 = CHF 3’501.58."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG jährlich – 1",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (32 Jahre) arbeitet jeden Monat 176 Stunden zu CHF 25.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 10.4 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der gesamte jährliche BVG-Beitrag?",
+        "answer": 3501.58,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 176 × 25.50 = CHF 4’488.00; Jahreslohn: 4’488.00 × 13 = CHF 58’344.00; versicherter Lohn: 58’344.00 − 24’675 = CHF 33’669.00; BVG gesamt: 33’669.00 × 10.4 ÷ 100 = CHF 3’501.58."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG monatlich – 1",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (32 Jahre) arbeitet jeden Monat 176 Stunden zu CHF 25.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 10.4 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der monatliche Arbeitnehmerabzug bei zwölf Abrechnungsmonaten?",
+        "answer": 145.9,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 176 × 25.50 = CHF 4’488.00; Jahreslohn: 4’488.00 × 13 = CHF 58’344.00; versicherter Lohn: 58’344.00 − 24’675 = CHF 33’669.00; BVG gesamt: 33’669.00 × 10.4 ÷ 100 = CHF 3’501.58. Arbeitnehmeranteil: BVG gesamt ÷ 2 ÷ 12 = CHF 145.90."
+      },
+      {
+        "type": "custom",
+        "title": "BVG und vollständige Lohnabrechnung – 1",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (32 Jahre) arbeitet jeden Monat 176 Stunden zu CHF 25.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 10.4 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. In diesem Monat leistet er zusätzlich 22 Überstunden mit 25 % Zuschlag. Die Überstunden werden für diese Übung nicht in den versicherten Jahreslohn eingerechnet. Weitere Sozialabzüge: 8.75 % vom Monatsbrutto. Kinderzulagen: CHF 400. Wie hoch ist die Auszahlung (BVG auf zwölf Monate verteilt)?",
+        "answer": 4989.29,
+        "unit": "CHF",
+        "hint": "Berechne zuerst den BVG-Abzug aus dem regulären Jahreslohn. Danach Monatsbrutto inklusive Überstunden und übrige Abzüge.",
+        "solution": "Monatslohn: 176 × 25.50 = CHF 4’488.00; Jahreslohn: 4’488.00 × 13 = CHF 58’344.00; versicherter Lohn: 58’344.00 − 24’675 = CHF 33’669.00; BVG gesamt: 33’669.00 × 10.4 ÷ 100 = CHF 3’501.58. BVG monatlich: CHF 145.90; Überstunden: CHF 701.25; Monatsbrutto: CHF 5’189.25; übrige Abzüge: CHF 454.06; Auszahlung: Brutto − übrige Abzüge − BVG monatlich + 400 = CHF 4’989.29."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und Versicherter Lohn – 2",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (39 Jahre) arbeitet jeden Monat 186 Stunden zu CHF 28.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 13.4 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der versicherte Jahreslohn?",
+        "answer": 44238.0,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 186 × 28.50 = CHF 5’301.00; Jahreslohn: 5’301.00 × 13 = CHF 68’913.00; versicherter Lohn: 68’913.00 − 24’675 = CHF 44’238.00; BVG gesamt: 44’238.00 × 13.4 ÷ 100 = CHF 5’927.89."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG jährlich – 2",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (39 Jahre) arbeitet jeden Monat 186 Stunden zu CHF 28.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 13.4 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der gesamte jährliche BVG-Beitrag?",
+        "answer": 5927.89,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 186 × 28.50 = CHF 5’301.00; Jahreslohn: 5’301.00 × 13 = CHF 68’913.00; versicherter Lohn: 68’913.00 − 24’675 = CHF 44’238.00; BVG gesamt: 44’238.00 × 13.4 ÷ 100 = CHF 5’927.89."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG monatlich – 2",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (39 Jahre) arbeitet jeden Monat 186 Stunden zu CHF 28.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 13.4 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der monatliche Arbeitnehmerabzug bei zwölf Abrechnungsmonaten?",
+        "answer": 247.0,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 186 × 28.50 = CHF 5’301.00; Jahreslohn: 5’301.00 × 13 = CHF 68’913.00; versicherter Lohn: 68’913.00 − 24’675 = CHF 44’238.00; BVG gesamt: 44’238.00 × 13.4 ÷ 100 = CHF 5’927.89. Arbeitnehmeranteil: BVG gesamt ÷ 2 ÷ 12 = CHF 247.00."
+      },
+      {
+        "type": "custom",
+        "title": "BVG und vollständige Lohnabrechnung – 2",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (39 Jahre) arbeitet jeden Monat 186 Stunden zu CHF 28.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 13.4 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. In diesem Monat leistet er zusätzlich 24 Überstunden mit 25 % Zuschlag. Die Überstunden werden für diese Übung nicht in den versicherten Jahreslohn eingerechnet. Weitere Sozialabzüge: 8.75 % vom Monatsbrutto. Kinderzulagen: CHF 400. Wie hoch ist die Auszahlung (BVG auf zwölf Monate verteilt)?",
+        "answer": 5770.35,
+        "unit": "CHF",
+        "hint": "Berechne zuerst den BVG-Abzug aus dem regulären Jahreslohn. Danach Monatsbrutto inklusive Überstunden und übrige Abzüge.",
+        "solution": "Monatslohn: 186 × 28.50 = CHF 5’301.00; Jahreslohn: 5’301.00 × 13 = CHF 68’913.00; versicherter Lohn: 68’913.00 − 24’675 = CHF 44’238.00; BVG gesamt: 44’238.00 × 13.4 ÷ 100 = CHF 5’927.89. BVG monatlich: CHF 247.00; Überstunden: CHF 855.00; Monatsbrutto: CHF 6’156.00; übrige Abzüge: CHF 538.65; Auszahlung: Brutto − übrige Abzüge − BVG monatlich + 400 = CHF 5’770.35."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und Versicherter Lohn – 3",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (52 Jahre) arbeitet jeden Monat 180 Stunden zu CHF 31.20. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 18.6 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der versicherte Jahreslohn?",
+        "answer": 48333.0,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 180 × 31.20 = CHF 5’616.00; Jahreslohn: 5’616.00 × 13 = CHF 73’008.00; versicherter Lohn: 73’008.00 − 24’675 = CHF 48’333.00; BVG gesamt: 48’333.00 × 18.6 ÷ 100 = CHF 8’989.94."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG jährlich – 3",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (52 Jahre) arbeitet jeden Monat 180 Stunden zu CHF 31.20. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 18.6 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der gesamte jährliche BVG-Beitrag?",
+        "answer": 8989.94,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 180 × 31.20 = CHF 5’616.00; Jahreslohn: 5’616.00 × 13 = CHF 73’008.00; versicherter Lohn: 73’008.00 − 24’675 = CHF 48’333.00; BVG gesamt: 48’333.00 × 18.6 ÷ 100 = CHF 8’989.94."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG monatlich – 3",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (52 Jahre) arbeitet jeden Monat 180 Stunden zu CHF 31.20. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 18.6 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der monatliche Arbeitnehmerabzug bei zwölf Abrechnungsmonaten?",
+        "answer": 374.58,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 180 × 31.20 = CHF 5’616.00; Jahreslohn: 5’616.00 × 13 = CHF 73’008.00; versicherter Lohn: 73’008.00 − 24’675 = CHF 48’333.00; BVG gesamt: 48’333.00 × 18.6 ÷ 100 = CHF 8’989.94. Arbeitnehmeranteil: BVG gesamt ÷ 2 ÷ 12 = CHF 374.58."
+      },
+      {
+        "type": "custom",
+        "title": "BVG und vollständige Lohnabrechnung – 3",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (52 Jahre) arbeitet jeden Monat 180 Stunden zu CHF 31.20. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 18.6 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. In diesem Monat leistet er zusätzlich 26 Überstunden mit 25 % Zuschlag. Die Überstunden werden für diese Übung nicht in den versicherten Jahreslohn eingerechnet. Weitere Sozialabzüge: 8.75 % vom Monatsbrutto. Kinderzulagen: CHF 400. Wie hoch ist die Auszahlung (BVG auf zwölf Monate verteilt)?",
+        "answer": 6075.29,
+        "unit": "CHF",
+        "hint": "Berechne zuerst den BVG-Abzug aus dem regulären Jahreslohn. Danach Monatsbrutto inklusive Überstunden und übrige Abzüge.",
+        "solution": "Monatslohn: 180 × 31.20 = CHF 5’616.00; Jahreslohn: 5’616.00 × 13 = CHF 73’008.00; versicherter Lohn: 73’008.00 − 24’675 = CHF 48’333.00; BVG gesamt: 48’333.00 × 18.6 ÷ 100 = CHF 8’989.94. BVG monatlich: CHF 374.58; Überstunden: CHF 1’014.00; Monatsbrutto: CHF 6’630.00; übrige Abzüge: CHF 580.12; Auszahlung: Brutto − übrige Abzüge − BVG monatlich + 400 = CHF 6’075.29."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und Versicherter Lohn – 4",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (22 Jahre) arbeitet jeden Monat 172 Stunden zu CHF 24.80. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 3.2 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der versicherte Jahreslohn?",
+        "answer": 30777.8,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 172 × 24.80 = CHF 4’265.60; Jahreslohn: 4’265.60 × 13 = CHF 55’452.80; versicherter Lohn: 55’452.80 − 24’675 = CHF 30’777.80; BVG gesamt: 30’777.80 × 3.2 ÷ 100 = CHF 984.89."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG jährlich – 4",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (22 Jahre) arbeitet jeden Monat 172 Stunden zu CHF 24.80. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 3.2 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der gesamte jährliche BVG-Beitrag?",
+        "answer": 984.89,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 172 × 24.80 = CHF 4’265.60; Jahreslohn: 4’265.60 × 13 = CHF 55’452.80; versicherter Lohn: 55’452.80 − 24’675 = CHF 30’777.80; BVG gesamt: 30’777.80 × 3.2 ÷ 100 = CHF 984.89."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG monatlich – 4",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (22 Jahre) arbeitet jeden Monat 172 Stunden zu CHF 24.80. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 3.2 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der monatliche Arbeitnehmerabzug bei zwölf Abrechnungsmonaten?",
+        "answer": 41.04,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 172 × 24.80 = CHF 4’265.60; Jahreslohn: 4’265.60 × 13 = CHF 55’452.80; versicherter Lohn: 55’452.80 − 24’675 = CHF 30’777.80; BVG gesamt: 30’777.80 × 3.2 ÷ 100 = CHF 984.89. Arbeitnehmeranteil: BVG gesamt ÷ 2 ÷ 12 = CHF 41.04."
+      },
+      {
+        "type": "custom",
+        "title": "BVG und vollständige Lohnabrechnung – 4",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (22 Jahre) arbeitet jeden Monat 172 Stunden zu CHF 24.80. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 3.2 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. In diesem Monat leistet er zusätzlich 28 Überstunden mit 25 % Zuschlag. Die Überstunden werden für diese Übung nicht in den versicherten Jahreslohn eingerechnet. Weitere Sozialabzüge: 8.75 % vom Monatsbrutto. Kinderzulagen: CHF 400. Wie hoch ist die Auszahlung (BVG auf zwölf Monate verteilt)?",
+        "answer": 5043.37,
+        "unit": "CHF",
+        "hint": "Berechne zuerst den BVG-Abzug aus dem regulären Jahreslohn. Danach Monatsbrutto inklusive Überstunden und übrige Abzüge.",
+        "solution": "Monatslohn: 172 × 24.80 = CHF 4’265.60; Jahreslohn: 4’265.60 × 13 = CHF 55’452.80; versicherter Lohn: 55’452.80 − 24’675 = CHF 30’777.80; BVG gesamt: 30’777.80 × 3.2 ÷ 100 = CHF 984.89. BVG monatlich: CHF 41.04; Überstunden: CHF 868.00; Monatsbrutto: CHF 5’133.60; übrige Abzüge: CHF 449.19; Auszahlung: Brutto − übrige Abzüge − BVG monatlich + 400 = CHF 5’043.37."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und Versicherter Lohn – 5",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (58 Jahre) arbeitet jeden Monat 190 Stunden zu CHF 29.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 20.8 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der versicherte Jahreslohn?",
+        "answer": 48190.0,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 190 × 29.50 = CHF 5’605.00; Jahreslohn: 5’605.00 × 13 = CHF 72’865.00; versicherter Lohn: 72’865.00 − 24’675 = CHF 48’190.00; BVG gesamt: 48’190.00 × 20.8 ÷ 100 = CHF 10’023.52."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG jährlich – 5",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (58 Jahre) arbeitet jeden Monat 190 Stunden zu CHF 29.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 20.8 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der gesamte jährliche BVG-Beitrag?",
+        "answer": 10023.52,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 190 × 29.50 = CHF 5’605.00; Jahreslohn: 5’605.00 × 13 = CHF 72’865.00; versicherter Lohn: 72’865.00 − 24’675 = CHF 48’190.00; BVG gesamt: 48’190.00 × 20.8 ÷ 100 = CHF 10’023.52."
+      },
+      {
+        "type": "custom",
+        "title": "Stundenlohn und BVG monatlich – 5",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (58 Jahre) arbeitet jeden Monat 190 Stunden zu CHF 29.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 20.8 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. Wie hoch ist der monatliche Arbeitnehmerabzug bei zwölf Abrechnungsmonaten?",
+        "answer": 417.65,
+        "unit": "CHF",
+        "hint": "Stundenlohn × Stunden → Jahreslohn × 13 → Koordinationsabzug → BVG.",
+        "solution": "Monatslohn: 190 × 29.50 = CHF 5’605.00; Jahreslohn: 5’605.00 × 13 = CHF 72’865.00; versicherter Lohn: 72’865.00 − 24’675 = CHF 48’190.00; BVG gesamt: 48’190.00 × 20.8 ÷ 100 = CHF 10’023.52. Arbeitnehmeranteil: BVG gesamt ÷ 2 ÷ 12 = CHF 417.65."
+      },
+      {
+        "type": "custom",
+        "title": "BVG und vollständige Lohnabrechnung – 5",
+        "level": "Prüfungsvorbereitung",
+        "question": "Ein Mitarbeiter (58 Jahre) arbeitet jeden Monat 190 Stunden zu CHF 29.50. Er erhält einen vollen 13. Monatslohn. Koordinationsabzug CHF 24’675, BVG-Gesamtbeitrag 20.8 %, davon 50 % Arbeitnehmeranteil. Unterrichtswerte 2017. Runde erst das Endresultat. In diesem Monat leistet er zusätzlich 30 Überstunden mit 25 % Zuschlag. Die Überstunden werden für diese Übung nicht in den versicherten Jahreslohn eingerechnet. Weitere Sozialabzüge: 8.75 % vom Monatsbrutto. Kinderzulagen: CHF 400. Wie hoch ist die Auszahlung (BVG auf zwölf Monate verteilt)?",
+        "answer": 6106.37,
+        "unit": "CHF",
+        "hint": "Berechne zuerst den BVG-Abzug aus dem regulären Jahreslohn. Danach Monatsbrutto inklusive Überstunden und übrige Abzüge.",
+        "solution": "Monatslohn: 190 × 29.50 = CHF 5’605.00; Jahreslohn: 5’605.00 × 13 = CHF 72’865.00; versicherter Lohn: 72’865.00 − 24’675 = CHF 48’190.00; BVG gesamt: 48’190.00 × 20.8 ÷ 100 = CHF 10’023.52. BVG monatlich: CHF 417.65; Überstunden: CHF 1’106.25; Monatsbrutto: CHF 6’711.25; übrige Abzüge: CHF 587.23; Auszahlung: Brutto − übrige Abzüge − BVG monatlich + 400 = CHF 6’106.37."
+      },
+      {
+        "type": "custom",
+        "title": "BVG rückwärts – 1",
+        "level": "Prüfungsvorbereitung",
+        "question": "Der versicherte Jahreslohn beträgt CHF 35’125.00. Koordinationsabzug CHF 24’675. Der Jahreslohn umfasst 13 gleiche Monatslöhne. Wie hoch ist der monatliche Bruttolohn?",
+        "answer": 4600.0,
+        "unit": "CHF",
+        "hint": "Koordinationsabzug wieder addieren, dann durch 13 teilen.",
+        "solution": "(35’125.00 + 24’675) ÷ 13 = CHF 4’600.00."
+      },
+      {
+        "type": "custom",
+        "title": "BVG rückwärts – 2",
+        "level": "Prüfungsvorbereitung",
+        "question": "Der versicherte Jahreslohn beträgt CHF 42’925.00. Koordinationsabzug CHF 24’675. Der Jahreslohn umfasst 13 gleiche Monatslöhne. Wie hoch ist der monatliche Bruttolohn?",
+        "answer": 5200.0,
+        "unit": "CHF",
+        "hint": "Koordinationsabzug wieder addieren, dann durch 13 teilen.",
+        "solution": "(42’925.00 + 24’675) ÷ 13 = CHF 5’200.00."
+      },
+      {
+        "type": "custom",
+        "title": "BVG rückwärts – 3",
+        "level": "Prüfungsvorbereitung",
+        "question": "Der versicherte Jahreslohn beträgt CHF 50’725.00. Koordinationsabzug CHF 24’675. Der Jahreslohn umfasst 13 gleiche Monatslöhne. Wie hoch ist der monatliche Bruttolohn?",
+        "answer": 5800.0,
+        "unit": "CHF",
+        "hint": "Koordinationsabzug wieder addieren, dann durch 13 teilen.",
+        "solution": "(50’725.00 + 24’675) ÷ 13 = CHF 5’800.00."
+      },
+      {
+        "type": "custom",
+        "title": "BVG rückwärts – 4",
+        "level": "Prüfungsvorbereitung",
+        "question": "Der versicherte Jahreslohn beträgt CHF 39’025.00. Koordinationsabzug CHF 24’675. Der Jahreslohn umfasst 13 gleiche Monatslöhne. Wie hoch ist der monatliche Bruttolohn?",
+        "answer": 4900.0,
+        "unit": "CHF",
+        "hint": "Koordinationsabzug wieder addieren, dann durch 13 teilen.",
+        "solution": "(39’025.00 + 24’675) ÷ 13 = CHF 4’900.00."
       }
     ]
   },
