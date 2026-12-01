@@ -25,7 +25,7 @@ window.DEFAULT_CHAPTERS = [
       },
       {
         "title": "BVG und Koordinationsabzug",
-        "text": "Zuerst den Jahreslohn berechnen. Davon den vorgegebenen Koordinationsabzug abziehen. Auf diesem versicherten Lohn wird der angegebene Beitrag berechnet. In der Praxis gelten zusätzlich Eintrittsschwellen, Mindest- und Höchstbeträge sowie reglementarische Regeln. Die Aufgaben verwenden bewusst ein vereinfachtes Modell. Der angegebene Beitrag ist nicht automatisch der Arbeitnehmeranteil."
+        "text": "Für unsere Branchenübungen gilt: Monatslohn × 13 = Jahresbruttolohn. Erst danach den Koordinationsabzug abziehen. Eintrittsschwelle und Mindest-/Höchstlohn gemäss Unterrichtswerten 2017 beachten. Der angegebene Beitrag ist nicht automatisch der Arbeitnehmeranteil."
       },
       {
         "title": "Überstunden und Teuerung",
@@ -54,6 +54,10 @@ window.DEFAULT_CHAPTERS = [
       {
         "title": "Musterrechnung BVG mit 13. Monatslohn",
         "text": "CHF 4’500 × 12 = CHF 54’000. Plus CHF 4’500 ergibt CHF 58’500 Jahreslohn. Minus CHF 24’675 ergibt CHF 33’825 versicherten Lohn. Die Vorlage enthält einen Additionsfehler (59’500 statt 58’500)."
+      },
+      {
+        "title": "Mehrstufige Aufgaben und Lernende",
+        "text": "Bei einer Lohnerhöhung zuerst den neuen Grundlohn berechnen. Sozialabzüge beziehen sich auf den Bruttolohn; feste BVG-Abzüge separat abziehen. Bei einem 16-jährigen Lernenden fallen in unseren Aufgaben keine AHV/IV/EO-, ALV- oder BVG-Abzüge an; NBU bei mindestens acht Wochenstunden. Pauschale BVG-Sätze auf Bruttolöhne sind nur ausdrücklich genannte Übungsannahmen."
       }
     ],
     "glossary": [
@@ -154,11 +158,12 @@ window.DEFAULT_CHAPTERS = [
       "Prozentsatz = Prozentwert ÷ Grundwert × 100",
       "Nettolohn = Bruttolohn × (100 − Abzugssatz) ÷ 100",
       "Bruttolohn = Nettolohn × 100 ÷ (100 − Abzugssatz)",
-      "Versicherter BVG-Lohn = Jahreslohn − Koordinationsabzug (vereinfacht)",
       "Überstundenlohn = Stundenlohn × (1 + Zuschlag ÷ 100) × Stunden",
       "Jahreslohn = Monatslohn × Anzahl Monatslöhne",
       "Nettolohn I = Bruttolohn − Sozialabzüge",
-      "Nettolohn II = Nettolohn I + weitere Zulagen − weitere Abzüge"
+      "Nettolohn II = Nettolohn I + weitere Zulagen − weitere Abzüge",
+      "BVG-Jahresbruttolohn = Monatslohn × 13",
+      "Versicherter BVG-Lohn = Jahresbruttolohn − Koordinationsabzug (Grenzwerte 2017 beachten)"
     ],
     "tasks": [
       {
@@ -600,6 +605,262 @@ window.DEFAULT_CHAPTERS = [
         "unit": "CHF",
         "hint": "Zuerst Nettolohn I berechnen.",
         "solution": "4800 − 460 = 4340; 4340 + 230 − 50 = CHF 4520"
+      },
+      {
+        "type": 10,
+        "title": "Teuerung und Überstunden – Variante 1",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5250,
+          100,
+          176,
+          34,
+          16.3
+        ]
+      },
+      {
+        "type": 10,
+        "title": "Teuerung und Überstunden – Variante 2",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          4800,
+          150,
+          180,
+          24,
+          13.5
+        ]
+      },
+      {
+        "type": 10,
+        "title": "Teuerung und Überstunden – Variante 3",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5100,
+          125,
+          186,
+          28,
+          14.2
+        ]
+      },
+      {
+        "type": 10,
+        "title": "Teuerung und Überstunden – Variante 4",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5600,
+          200,
+          176,
+          36,
+          15.1
+        ]
+      },
+      {
+        "type": 11,
+        "title": "Sozialabzüge zusammenrechnen – Variante 1",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          4500,
+          5.125,
+          1.1,
+          2.4,
+          234
+        ]
+      },
+      {
+        "type": 11,
+        "title": "Sozialabzüge zusammenrechnen – Variante 2",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5100,
+          5.3,
+          1.1,
+          1.8,
+          260
+        ]
+      },
+      {
+        "type": 11,
+        "title": "Sozialabzüge zusammenrechnen – Variante 3",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          3950,
+          5.125,
+          1.1,
+          2.1,
+          180
+        ]
+      },
+      {
+        "type": 11,
+        "title": "Sozialabzüge zusammenrechnen – Variante 4",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5800,
+          5.3,
+          1.1,
+          2.4,
+          310
+        ]
+      },
+      {
+        "type": 12,
+        "title": "Jährliche Lohnauszahlung – Variante 1",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          4400,
+          5.125,
+          1.1,
+          4358.35
+        ]
+      },
+      {
+        "type": 12,
+        "title": "Jährliche Lohnauszahlung – Variante 2",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          4800,
+          5.3,
+          1.1,
+          3200
+        ]
+      },
+      {
+        "type": 12,
+        "title": "Jährliche Lohnauszahlung – Variante 3",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5300,
+          5.125,
+          1.1,
+          4100
+        ]
+      },
+      {
+        "type": 12,
+        "title": "Jährliche Lohnauszahlung – Variante 4",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5700,
+          5.3,
+          1.1,
+          4500
+        ]
+      },
+      {
+        "type": 13,
+        "title": "Nettolohnsumme mit Lernendem – Variante 1",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          4500,
+          3700,
+          2500,
+          900,
+          5.125,
+          1.1,
+          2.4,
+          2
+        ]
+      },
+      {
+        "type": 13,
+        "title": "Nettolohnsumme mit Lernendem – Variante 2",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5200,
+          4100,
+          3200,
+          1100,
+          5.3,
+          1.1,
+          2,
+          3
+        ]
+      },
+      {
+        "type": 13,
+        "title": "Nettolohnsumme mit Lernendem – Variante 3",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          4800,
+          3900,
+          2900,
+          850,
+          5.125,
+          1.1,
+          1.8,
+          2.5
+        ]
+      },
+      {
+        "type": 13,
+        "title": "Nettolohnsumme mit Lernendem – Variante 4",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5500,
+          4200,
+          3100,
+          1000,
+          5.3,
+          1.1,
+          2.4,
+          3
+        ]
+      },
+      {
+        "type": 14,
+        "title": "Vollständige Lohnabrechnung – Variante 1",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          4200,
+          176,
+          32,
+          8.75,
+          97,
+          2,
+          200
+        ]
+      },
+      {
+        "type": 14,
+        "title": "Vollständige Lohnabrechnung – Variante 2",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          4800,
+          180,
+          24,
+          9.2,
+          145,
+          2,
+          215
+        ]
+      },
+      {
+        "type": 14,
+        "title": "Vollständige Lohnabrechnung – Variante 3",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5200,
+          186,
+          28,
+          10.1,
+          180,
+          1,
+          230
+        ]
+      },
+      {
+        "type": 14,
+        "title": "Vollständige Lohnabrechnung – Variante 4",
+        "level": "Prüfungsvorbereitung",
+        "values": [
+          5600,
+          176,
+          36,
+          9.5,
+          210,
+          3,
+          220
+        ]
       }
     ]
   },
